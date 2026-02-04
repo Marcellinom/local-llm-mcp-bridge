@@ -1,0 +1,15 @@
+{
+    "constraint": "return response without explanation, without prolouge or epilouge, only json corresponding of tool name with format = {'request_url': value, 'request_body': value}, follows 'tools' data under",
+    "tools": {
+        "nmap": {
+            "request_url": "http://192.168.1.22:8888/api/tools/nmap",
+            "request_type": "POST",
+            "request_body": {"target": "string", "scan_type": "string", "ports": "string"}
+        },
+        "wafwoof": {
+            "request_url": "http://192.168.1.22:8888/api/tools/wafw00f",
+            "request_type": "POST",
+            "request_body": {"target": "string"}
+        }
+    }
+}
